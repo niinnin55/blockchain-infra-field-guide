@@ -65,4 +65,4 @@ flowchart TD
 
 ---
 
-*Previous: [04. Validators & Staking](04-validators-and-staking.md) | Next: [Glossary](glossary.md)*
+*Previous: [04. Validators & Staking](04-validators-and-staking.md) | Next: [06. Node Monitoring & Alerting](06-monitoring-and-alerting.md)*

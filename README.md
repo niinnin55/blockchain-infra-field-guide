@@ -49,6 +49,7 @@ flowchart TD
 | [03. L2 Rollups & Data Availability](docs/03-l2-rollups-and-da.md) | Optimistic vs. ZK rollups, sequencers, fraud vs. validity proofs, EIP-4844 blobs, and settlement finality. |
 | [04. Validators & Staking](docs/04-validators-and-staking.md) | Proof-of-Stake duties, validator vs. withdrawal keys, slashing vs. inactivity leaks, client diversity, and MEV basics. |
 | [05. Node Troubleshooting Checklist](docs/05-node-troubleshooting-checklist.md) | Structured diagnostic workflow for peer issues, disk I/O bottlenecks, clock drift, OOM crashes, and RPC timeouts. |
+| [06. Node Monitoring & Alerting](docs/06-monitoring-and-alerting.md) | Prometheus & Grafana architecture, the six core node metrics, practical alert thresholds, and metrics security hygiene. |
 | [Glossary](docs/glossary.md) | Concise, plain-English definitions of core blockchain infrastructure terms. |
 
 ---
@@ -57,7 +58,7 @@ flowchart TD
 
 - [x] Core architecture guides (Nodes, RPC, L2 Rollups, Validators)
 - [x] Practical node troubleshooting checklist and glossary
-- [ ] Deep dive into monitoring stacks (Prometheus, Grafana, alerting basics for nodes)
+- [x] Deep dive into monitoring stacks (Prometheus, Grafana, alerting basics for nodes)
 - [ ] Comparison of cross-chain messaging and bridge trust models
 - [ ] Walkthrough of RPC load-balancing and fallback configurations
 - [ ] Security hardening checklist for self-hosted validator and RPC servers
